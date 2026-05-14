@@ -1,5 +1,5 @@
-mod board;
-use crate::board::board::ChessBoard;
+mod window;
+use crate::window::board::ChessBoard;
 
 fn main() {
   let native_options = eframe::NativeOptions::default();
